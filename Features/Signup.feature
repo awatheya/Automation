@@ -5,3 +5,5 @@ Scenario Outline: 02 Chosen newsroom stored in cookie
     Then selection shall be stored in cookie <cookie>
     And User able to login
     And Gives expected output
+    And user gives input
+    Then user goes to page
